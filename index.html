@@ -4,19 +4,19 @@
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>My Portfolio - Ahmedali</title>
 <style>
-  body { font-family: Arial, sans-serif; text-align: center; padding: 20px; margin: 0; background: black; overflow-x: hidden; }
+  body { font-family: Arial, sans-serif; text-align: center; padding: 20px; margin: 0; background: #E1C606black; overflow-x: hidden; }
   canvas { position: fixed; top: 0; left: 0; z-index: -1; }
   .content { position: relative; z-index: 1; }
   h1 { color: #000000; font-size: 28px; margin-top: 20px; }
-  p { color: #222; font-size: 18px; line-height: 1.6; }
+  p { color: #E1C606; font-size: 18px; line-height: 1.6; }
   img.profile {
     width: 150px; height: 150px;
     border-radius: 50%; object-fit: cover;
-    border: 4px solid #51F90B;
-    background: #333; /* shows if image fails */
+    border: 4px solid #0B28F9;
+    background: #E10808; /* shows if image fails */
     display: block; margin: 0 auto;
   }
-  .card { background: hsla(80, 88%, 27%, 0.92); max-width: 500px; margin: 20px auto; padding: 25px; border-radius: 15px; border: 2px solid #68E21F; box-shadow: 0 0 20px #00ff8866; }
+  .card { background: hsla(210, 88%, 27%, 0.92); max-width: 500px; margin: 20px auto; padding: 25px; border-radius: 15px; border: 2px solid #1FBCE2; box-shadow: 0 0 20px #00ff8866; }
 </style>
 </head>
 <body>
@@ -24,7 +24,7 @@
 <div class="content">
   <div class="card">
     <h1>My Portfolio</h1>
-    <!-- FIXED: added class and onerror check -->
+    <!-- FLOAT: added class and onerror check -->
     <img class="profile" src="profile.jpg" alt="My Profile Picture" onerror="this.src='https://via.placeholder.com/150?text=Add+profile.jpg'">
     <h1>Hello, I'm Ahmedali!</h1>
     <p>I am an Information Technology student. I love programming and web development.</p>
